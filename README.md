@@ -45,7 +45,7 @@ curl -X POST http://127.0.0.1:8000/clients \
 ```bash
 curl -X POST http://127.0.0.1:8000/clients/1/memberships \
   -H "Content-Type: application/json" \
-  -d '{"plan_id":2}'
+  -d '{"tariff_id":2}'
 ```
 
 Отметить посещение:
